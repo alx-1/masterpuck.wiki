@@ -1,0 +1,1 @@
+An arduino midi clock project based on https://github.com/DieterVDW/arduino-midi-clock. Tap tempo is off for the moment but there are hardware files.![a midi clock shaped like a hockey puck](https://github.com/alx-1/masterpuck/blob/master/master_puck_wiki/photo.jpg)
